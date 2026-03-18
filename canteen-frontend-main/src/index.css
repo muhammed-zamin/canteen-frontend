@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 93%; /* #F4F1E8 Tray Cream */
+    --foreground: 0 0% 16%; /* #2A2A2A Charcoal */
+
+    --card: 0 0% 100%; /* Plate White */
+    --card-foreground: 0 0% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 16%;
+
+    --primary: 12 85% 46%; /* #D93A10 Ketchup Red */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 33% 93%;
+    --secondary-foreground: 0 0% 16%;
+
+    --muted: 40 20% 88%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 40 33% 93%;
+    --accent-foreground: 0 0% 16%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 85%; /* #D8D8D8 Steel Grey */
+    --input: 0 0% 85%;
+    --ring: 12 85% 46%;
+
+    --radius: 0.5rem;
+
+    --font-heading: 'Arvo', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
